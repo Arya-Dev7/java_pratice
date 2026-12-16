@@ -1,5 +1,4 @@
 package day6;
-
 public class iteration 
 {
     static class node {
