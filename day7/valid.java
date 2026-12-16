@@ -6,7 +6,6 @@ public class valid
 static boolean isValid(String text)
 {
 Stack<Character> s = new Stack<>();
-
     for(char c : text.toCharArray())
     {
         if(c=='(' || c=='{' || c=='[')
