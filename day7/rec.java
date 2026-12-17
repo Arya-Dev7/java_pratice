@@ -3,7 +3,6 @@ package day7;
 public class rec
 {
     static int count = 1;
-
     static void method(int n)
     {
         System.out.println(count);
@@ -15,7 +14,6 @@ public class rec
         }
        method(n);
     }
-
     public static void main(String[] args)
     {
         method(10);

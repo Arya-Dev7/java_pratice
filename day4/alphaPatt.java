@@ -16,6 +16,7 @@ public class alphaPatt
                 System.out.print((char)(i+65)+" ");
             }
             System.out.println();
+            sc.close();
         }
     }
 }
